@@ -23,7 +23,8 @@ A lightweight, self-hosted Sudoku generator and playable Bootstrap 5 web compone
 ├── sudoku_puzzle.php      # Difficulty masking helper (hides cells to create playable puzzles)
 ├── sudoku_api.php         # JSON endpoint for loading new puzzles without page reloads
 ├── sudoku_widget.php      # Self-contained Bootstrap 5 + JS Sudoku component
-├── play.php               # Host page demonstrating the playable Sudoku widget
+├── play.php               # Host page demonstrating the playable Sudoku widget WITH a Database
+└── play_nodb.php          # Host page demonstrating the playable Sudoku widget WITHOUT a Database
 ├── testpage.php           # Development page that generates and saves a board on refresh
 └── seed_boards.php        # CLI-only batch script to pre-populate 1,000 boards
 ```
