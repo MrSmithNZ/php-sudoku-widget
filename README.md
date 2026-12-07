@@ -74,11 +74,21 @@ return [
 
 > **Security Tip:** For production deployments, move `sudoku_config.php` one directory **above** your public web root (e.g., `/var/www/sudoku_config.php`) and update `db.php` to load `dirname(__DIR__) . '/sudoku_config.php'`.
 
-### 3. Pre-Populate Boards (Optional)
+### 3. Pre-Populate Boards 
 Run the CLI seeder script from your terminal to insert 1,000 valid Sudoku boards in a single transaction:
 
 ```bash
 php seed_boards.php
+
+OR
+
+ To create some puzzles view testpage.php which will save a puzzle every-time you click refresh.
+
+ Note you could just use
+
+$gameBoardJson = generateSudokuBoard();
+
+ to generate a puzzle which is returned in json and skip the DB altogether 
 ```
 
 ---
