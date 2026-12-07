@@ -96,7 +96,7 @@ $gameBoardJson = generateSudokuBoard();
 ## Usage
 
 - **Play the Game:** Open `play.php` in your browser. Use the difficulty selector (`Easy`, `Medium`, `Hard`), click **New** to fetch a random board via `sudoku_api.php`, and click **Check Solution** to verify your grid.
-- **Play With No DB:**Open `play_nodb.php` in your browser.
+- **Play With No DB:** Open `play_nodb.php` in your browser.
 - **Embed in Another Page:** Include `sudoku_widget.php` inside any Bootstrap 5 layout container:
   ```php
   <div class="container py-4">
