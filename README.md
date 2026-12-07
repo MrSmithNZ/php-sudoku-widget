@@ -2,6 +2,8 @@
 
 A lightweight, self-hosted Sudoku generator and playable Bootstrap 5 web component built with PHP, MariaDB/MySQL, and vanilla JavaScript. Designed to run efficiently on low-power hardware such as a Raspberry Pi.
 
+![Sudoku Widget Screenshot](images/Screenshot.png)
+
 ## Features
 
 - **Custom 4D Grid Generator (`sudoku_generator.php`):** Generates valid 9×9 Sudoku solutions structured as a 3×3 outer grid of 3×3 sub-grids (`$board[outerRow][outerCol][innerRow][innerCol]`), complete with dead-end detection and retry guards.
